@@ -25,7 +25,7 @@ public class TicketPlusApplication {
                         }
 
         }
-        System.out.println("=======thanks visit again=====");
+        System.out.println("=======thanks visit again========");
 
     }
 }
